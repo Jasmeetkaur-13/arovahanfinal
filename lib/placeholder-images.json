@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "advertisement-1",
+      "description": "First advertisement banner",
+      "imageUrl": "https://images.unsplash.com/photo-1675869940341-d495d49010b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9tb3Rpb24lMjBtYXJrZXRpbmd8ZW58MHx8fHwxNzYzMjg3MjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "promotion marketing"
+    },
+    {
+      "id": "advertisement-2",
+      "description": "Second advertisement banner",
+      "imageUrl": "https://images.unsplash.com/photo-1551730459-92db2a308d6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZWFsJTIwb2ZmZXJ8ZW58MHx8fHwxNzYzMjg3MjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "deal offer"
+    },
+    {
+      "id": "rider-profile-1",
+      "description": "Profile photo of a rider",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMyNTYwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "rider-aadhar-1",
+      "description": "Aadhar card of a rider",
+      "imageUrl": "https://images.unsplash.com/photo-1605841561924-926295c558fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkb2N1bWVudCUyMGlkfGVufDB8fHx8MTc2MzI4NzIxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "document id"
+    },
+    {
+      "id": "vehicle-rc-1",
+      "description": "Vehicle RC book",
+      "imageUrl": "https://images.unsplash.com/photo-1760573541607-5c76283fb005?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkJTIwZG9jdW1lbnR8ZW58MHx8fHwxNzYzMjg3MjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "card document"
+    },
+    {
+      "id": "vehicle-insurance-1",
+      "description": "Vehicle insurance paper",
+      "imageUrl": "https://images.unsplash.com/photo-1762427354051-a9bdb181ae3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYXBlcndvcmslMjBwb2xpY3l8ZW58MHx8fHwxNzYzMjg3MjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paperwork policy"
+    },
+    {
+      "id": "vehicle-puc-1",
+      "description": "Vehicle PUC certificate",
+      "imageUrl": "https://images.unsplash.com/photo-1568137224279-f19f0f825447?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjZXJ0aWZpY2F0ZSUyMGZvcm18ZW58MHx8fHwxNzYzMjg3MjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "certificate form"
+    },
+    {
+      "id": "emergency-service-1",
+      "description": "Image for emergency service",
+      "imageUrl": "https://images.unsplash.com/photo-1636761358954-cebc0e5dfebb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVjaGFuaWMlMjBjYXJ8ZW58MHx8fHwxNzYzMjc0NDM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanic car"
+    }
+  ]
+}
